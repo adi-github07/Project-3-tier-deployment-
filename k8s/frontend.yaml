@@ -31,7 +31,3 @@ spec:
       targetPort: 80
   selector:
     app: frontend
-  template:
-    spec:
-      containers:
-        - image: adityashanbhag29/frontend:496786b
